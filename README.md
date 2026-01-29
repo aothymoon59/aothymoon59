@@ -15,8 +15,8 @@ Welcome to my GitHub profile! I'm Moon, a passionate frontend web developer with
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=aothymoon59&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=aothymoon59&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=aothymoon59&icon=0&color=0)](https://visitcount.itsvg.in)
