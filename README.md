@@ -1,5 +1,5 @@
 # 💫 About Me:
-Welcome to my GitHub profile! I'm Moon, a passionate frontend web developer with a focus on JavaScript and React.js. I thrive on turning ideas into elegant and functional web applications, creating immersive user experiences, and solving complex problems with clean and efficient code.
+Welcome to my GitHub profile! I'm Moon, a passionate Software Developer who enjoys building modern, scalable, and efficient applications. I love solving complex problems, writing clean and maintainable code, and turning ideas into reliable software solutions.
 
 
 ## 🌐 Socials:
