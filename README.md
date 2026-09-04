@@ -15,8 +15,6 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-## Profile Visits
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aothymoon59&label=VISITORS&color=1C4587&style=for-the-badge" width="200"/>
 </p>
