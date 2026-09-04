@@ -18,7 +18,7 @@
 ## Profile Visits
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aothymoon59&label=VISITORS&color=ffffff&style=for-the-badge" width="200"/>
+  <img src="https://komarev.com/ghpvc/?username=aothymoon59&label=VISITORS&color=1C4587&style=for-the-badge" width="200"/>
 </p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
