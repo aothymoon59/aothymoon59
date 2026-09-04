@@ -15,7 +15,10 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
----
-[![](https://komarev.com/ghpvc/?username=aothymoon59&icon=2&color=1)](https://visitcount.itsvg.in)
+## Profile Visits
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aothymoon59&label=VISITORS&color=ffffff&style=for-the-badge" width="200"/>
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
